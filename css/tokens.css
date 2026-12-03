@@ -1,0 +1,80 @@
+@font-face {
+  font-family: "Geist";
+  src: url("../assets/fonts/Geist-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  font-style: normal;
+}
+
+:root {
+  color-scheme: light;
+  --paper: #faf6ea;
+  --surface: #fffcf5;
+  --ink: #211f32;
+  --muted: #5e5d70;
+  --sand: #efe9d8;
+  --tick: #c9bfa6;
+  --orange: #ed9a47;
+  --orange-soft: #fbe3c6;
+  --orange-deep: #c96a1a;
+  --green: #82d78d;
+  --green-soft: #d6f2d9;
+  --yellow: #f0d05a;
+  --yellow-soft: #fbefc2;
+  --red: #e85953;
+  --red-soft: #fad6d3;
+  --purple: #755ce5;
+  --purple-soft: #e4defb;
+  --scrim: rgba(33, 31, 50, 0.4);
+  --stroke: 2px;
+  --shadow: 0 4px 0 0 var(--ink);
+  --shadow-sm: 0 2px 0 0 var(--ink);
+
+  --font-family-base: "Geist", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-size-title: 18px;
+  --font-size-body: 16px;
+  --font-size-meta: 14px;
+  --font-size-label: 12px;
+  --font-size-timer: 64px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  --color-bg: var(--paper);
+  --color-surface: var(--surface);
+  --color-text: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--orange);
+  --color-accent-soft: var(--orange-soft);
+  --color-track: var(--sand);
+  --color-tick: var(--tick);
+  --color-success: var(--green);
+  --color-success-soft: var(--green-soft);
+  --color-warn: var(--yellow);
+  --color-warn-soft: var(--yellow-soft);
+  --color-danger: var(--red);
+  --color-danger-soft: var(--red-soft);
+  --color-focus: var(--purple);
+  --color-focus-soft: var(--purple-soft);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+
+  --touch-target: 44px;
+  --content-max-width: 430px;
+  --avatar-photo-size: 3rem;
+  --doc-border-width: var(--stroke);
+  --doc-radius: var(--radius-md);
+  --doc-shadow: var(--shadow-sm);
+  --doc-accent-soft: var(--color-accent-soft);
+}

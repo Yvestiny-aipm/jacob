@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="盆底肌训练">
+  <rect width="512" height="512" rx="114" fill="#F0EEE6"/>
+  <circle cx="256" cy="256" r="156" fill="none" stroke="#181818" stroke-width="16"/>
+  <path d="M140 264 C176 264 188 188 256 188 S336 340 372 264" fill="none" stroke="#D97757" stroke-width="16" stroke-linecap="round"/>
+</svg>

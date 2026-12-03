@@ -1,0 +1,54 @@
+# 依赖与环境
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# 浏览器与测试产物
+playwright-report/
+test-results/
+pw-browsers/
+.playwright-mcp/
+*.log
+coverage/
+.nyc_output/
+
+# 打包与上传产物（脚本会在仓库外或当前目录生成 zip，不要提交）
+*.zip
+/Jacob-开发-上传包*.zip
+
+# 截图（应用资源里的 png/jpg/gif/svg 会正常入库；不要提交测试或设计截图目录）
+/截图/
+/shots/
+/screenshots/
+
+# 编辑器与系统垃圾
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# 密钥与本地配置
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*
+auth.json
+.npmrc
+
+# 构建缓存
+.cache/
+.next/
+dist/
+build/
+out/
+target/
