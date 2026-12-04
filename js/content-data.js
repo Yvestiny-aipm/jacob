@@ -1,6 +1,6 @@
 /* 自动生成：tools/import-original.py，勿手改。 */
 window.JACOB_CONTENT = {
- "appName": "盆底肌训练",
+ "appName": "Jacob",
  "safetyLines": [
   "糖尿病、50 岁以上、心血管或生殖器相关疾病，请先咨询医生。",
   "出现淤点、疼痛、肿胀、麻木，请立即停止并就医。"

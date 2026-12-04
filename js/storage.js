@@ -1,5 +1,7 @@
 import { DATA_VERSION, STORAGE_KEY } from "./config.js";
 
+const ALLOWED_APP_NAMES = new Set(["Jacob", "盆底肌训练"]);
+
 function cloneDefaultState() {
   return {
     consentAcceptedAt: null,
@@ -64,7 +66,7 @@ export function validateImportedPayload(payload) {
   if (typeof payload !== "object" || payload === null || Array.isArray(payload)) {
     throw new Error("导入数据必须是对象");
   }
-  if (payload.app !== "盆底肌训练") {
+  if (!ALLOWED_APP_NAMES.has(payload.app)) {
     throw new Error("app 字段无效");
   }
   if (!Number.isInteger(payload.version) || payload.version < 1) {
@@ -111,7 +113,7 @@ export function saveState(state) {
 
 export function exportState(state) {
   return {
-    app: "盆底肌训练",
+    app: "Jacob",
     version: DATA_VERSION,
     exportedAt: new Date().toISOString(),
     consentAcceptedAt: state.consentAcceptedAt,

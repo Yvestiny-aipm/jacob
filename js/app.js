@@ -890,7 +890,7 @@ function renderSettingsPage() {
           <input id="import-file" type="file" accept="application/json">
         </label>
         <label>或粘贴 JSON
-          <textarea id="import-text" rows="8" placeholder='{"app":"盆底肌训练"}'></textarea>
+          <textarea id="import-text" rows="8" placeholder='{"app":"Jacob"}'></textarea>
         </label>
         <button id="apply-import" class="btn">执行导入</button>
         <p id="import-result" class="result-text" aria-live="polite">${escapeHTML(settingsImportStatusMessage)}</p>
@@ -1368,7 +1368,7 @@ window.addEventListener("focus", () => {
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js?v=18").catch(() => {
+    navigator.serviceWorker.register("./sw.js?v=19").catch(() => {
       // Ignore registration errors.
     });
   });

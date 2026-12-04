@@ -1,4 +1,4 @@
-const CACHE_VERSION = "pelvic-app-static-v18";
+const CACHE_VERSION = "pelvic-app-static-v19";
 const IMAGE_CACHE_VERSION = "pelvic-app-images-v2";
 const IMAGE_PATH_RE = /\.(svg|png|jpe?g|gif|webp)(\?.*)?$/i;
 const STATIC_CACHE_PREFIX = "pelvic-app-static-v";

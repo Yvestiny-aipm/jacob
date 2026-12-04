@@ -1,4 +1,4 @@
-export const APP_NAME = "盆底肌训练";
+export const APP_NAME = "Jacob";
 
 export const STORAGE_KEY = "pelvic-app-data";
 export const DATA_VERSION = 1;
